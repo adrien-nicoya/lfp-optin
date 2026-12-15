@@ -7,7 +7,7 @@
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group identify setPersonProperties alias get_distinct_id getSessionId getSessionReplayUrl startSessionRecording stopSessionRecording".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
 posthog.init('phc_z7PB5LBDVxF2bi38QhWo5Jm8buCioaXqiFt7G9x9ZaFU',{api_host:'https://eu.i.posthog.com',ui_host:'https://eu.posthog.com',person_profiles:'identified_only'});
-posthog.register({variant: window.AB_VARIANT, client: 'lfp', page: 'mission-ps-octobre-2026'});
+posthog.register({variant: window.AB_VARIANT, client: 'lfp', page: 'mission-ps-janvier-2027'});
 window.phTrackSignup = function(){ try { posthog.capture('inscription', { variant: window.AB_VARIANT }, { send_instantly: true, transport: 'sendBeacon' }); } catch (e) {} };
 </script>
 <style>
@@ -49,7 +49,7 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #1455
 <main style="background:#FFFFFF;overflow-x:hidden">
 
   <div data-screen-label="00 Bandeau" style="background:#0F3D2E;color:#FFFFFF;padding:11px 20px;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;text-align:center">
-    <span style="font-weight:700;font-size:15px;line-height:1.2">Du 25 au 28 octobre à 20h</span>
+    <span style="font-weight:700;font-size:15px;line-height:1.2">Du 31 janvier au 3 février à 20h</span>
     <div id="countdown" style="flex-basis:100%;display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px">
       <span id="cd-label" style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#CFE6DB">Soirée 1 dans</span>
       <span id="cd-clock" style="display:flex;gap:6px;font-variant-numeric:tabular-nums">
@@ -68,8 +68,8 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #1455
     </style>
     <script>
     (function(){
-      // Soirées à 20h heure de Paris (passage à l'heure d'hiver le 25/10 : UTC+1)
-      var S=['2026-10-25T20:00:00+01:00','2026-10-26T20:00:00+01:00','2026-10-27T20:00:00+01:00','2026-10-28T20:00:00+01:00'].map(function(x){return new Date(x).getTime()});
+      // Soirées à 20h heure de Paris (heure d'hiver : UTC+1)
+      var S=['2027-01-31T20:00:00+01:00','2027-02-01T20:00:00+01:00','2027-02-02T20:00:00+01:00','2027-02-03T20:00:00+01:00'].map(function(x){return new Date(x).getTime()});
       var LIVE=150*60*1000; // durée considérée "en direct" : 2h30
       var $=function(i){return document.getElementById(i)}, p=function(n){return (n<10?'0':'')+n};
       function tick(){
